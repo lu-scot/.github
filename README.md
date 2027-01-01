@@ -4,6 +4,8 @@
 
 ## Enroll a project
 
+For UI projects, use [Lu’s Design](https://github.com/lu-scot/lus-design) and [register the app’s required CI check](https://github.com/lu-scot/lus-design/blob/main/INTEGRATION.md#register-an-app). Running `sync.py` generates agent instructions only. It does not register the app in Lu’s Design.
+
 Clone this repository alongside the project. From the project root, stage any new manifests first. Use Python 3 and Git.
 
 ```sh

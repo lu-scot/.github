@@ -34,6 +34,7 @@ Apply only rules relevant to the stack and features present. Repository instruct
   and compare the affected screens across supported sizes, themes, input
   methods and loading, empty and error states before removing a local copy.
   Leave untouched legacy UI in place until its migration is approved.
+- When an app first adopts Lu’s Design, [register its compatibility check](https://github.com/lu-scot/lus-design/blob/main/INTEGRATION.md#register-an-app) in Lu’s Design and verify that GitHub requires it before merging into `main`.
 - Use the library's spacing, colour, typography, surface and breakpoint
   tokens. Add reusable tokens only in the library. Prefer existing spacing
   tokens over ad hoc values. Reuse utility classes by meaning and check
